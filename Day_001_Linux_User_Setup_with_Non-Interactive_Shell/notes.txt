@@ -1,0 +1,11 @@
+To create the user with a non-interactive shell, prepend the command with sudo and use the -s flag to set the shell to /sbin/nologin:
+sudo useradd -s /sbin/nologin jim
+
+Verify the step was successful:
+Run the following command to check the newly created user's entry in the passwd file:
+grep jim /etc/passwd
+
+You should see an output like ravi:x:1001:1001::/home/ravi:/sbin/nologin, confirming the shell is set correctly.
+
+
+C:\Users\gussm\Github\100_days_of_devops\Day_001_Linux_User_Setup_with_Non-Interactive_Shell
